@@ -1,0 +1,15 @@
+{
+  "project_name": "qoz-land-finder",
+  "description": "A web application to crawl CREXI and LoopNet for land/lot properties matching QOZ 2.0 criteria near Alpharetta, GA",
+  "features": [
+    "Crawl CREXI and LoopNet for commercial land and lots",
+    "Filter properties by QOZ 2.0 rules criteria",
+    "Search within radius of Alpharetta, GA",
+    "Display property details (price, acreage, zoning, tract ID)",
+    "User authentication and saved searches",
+    "Alerts for new matching properties"
+  ],
+  "deployment_target": "vercel",
+  "ready_to_build": true,
+  "unclear_items": []
+}
